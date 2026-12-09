@@ -55,6 +55,10 @@ export default ({ config }: ConfigContext): ExpoConfig => ({
       },
     ],
   ],
+  extra: {
+    ...config.extra,
+    eas: { projectId: '888c26a9-7231-490d-a255-9e5116a93769' },
+  },
   experiments: {
     reactCompiler: true,
   },
